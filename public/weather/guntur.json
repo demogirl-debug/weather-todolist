@@ -1,0 +1,8 @@
+{
+  "city": "Guntur",
+  "temperature": 29,
+  "condition": "Sunny",
+  "humidity": 65,
+  "windSpeed": 12,
+  "description": "A warm and sunny day."
+}

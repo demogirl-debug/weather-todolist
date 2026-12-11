@@ -1,0 +1,8 @@
+{
+  "city": "Hyderabad",
+  "temperature": 26,
+  "condition": "Cloudy",
+  "humidity": 72,
+  "windSpeed": 9,
+  "description": "Cloudy weather with a cool breeze."
+}
